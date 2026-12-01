@@ -25,6 +25,8 @@ peng cheng 的默认工作区：工作区根以三个顶层 git submodule 挂载
 <!-- edges:start -->
 <!-- edges-constraints:start -->
 ## 本层硬约束
+<!-- edges-seed:preamble -->
+材料放在本层 `.edges/` 下各类型的目录里，以 `.edges/README` 的登记为准，只认已经初始化的类型。读写都走 `edges` skill，按类型用 `edges <模块>`，不要手改受管理的目录和索引。提问或动手之前，按当前任务的相关性，从该类型的根目录到相关子目录逐层查；本轮已经查过、输入也没变，就不再重复查。沉淀遵守该类型既有的创建与审批规则；识别出候选不等于获准落盘。
 
 - 本仓工作区根挂载三个内容 git submodule：`edges/`（框架）、`edges-brain-viruspc/`（公开脑）、`edges-brain-viruspc-private/`（私密脑）。检出用 `git submodule update --init`。这三份不写入 `.edges/compose/README.md`。
 - 默认业务内容写入对应内容子模块，不在本仓根堆笔记/任务正文。
@@ -32,6 +34,16 @@ peng cheng 的默认工作区：工作区根以三个顶层 git submodule 挂载
 - 默认优先写公开脑；敏感/私密内容只写私密脑。
 - Workspace 提交消息的标题与正文不得透露私密脑中的主题、项目名、文件名或内容摘要，也不得复制私密脑的提交消息。更新私密脑指针时使用中性描述，例如 `chore: update private submodule pointer`。
 - 内容子模块里的组织规则以该目录的 `README.md` 和 `AGENTS.md` 为准。
+<!-- edges-seed:memory -->
+只改文案时不查。用户要求记住、纠正你、给出约定，或结论已经验证时才沉淀。个人偏好和密钥只进 `user`；不检索就会做错事的规则，直接写进硬约束区块。
+<!-- edges-seed:notes -->
+话题可能已经有笔记时先查；同一主题的就更新原笔记，不新开。识别出候选可以提议一次，用户同意了才写。
+<!-- edges-seed:skills -->
+动手前先查本层的 managed 技能，有就照着做；`referenced` 只当索引，不改它的正文。同一串步骤做到第二遍时可以提议沉淀，用户同意了才写；沉淀的是流程，结论放进记忆。
+<!-- edges-seed:tasks -->
+提到待办、进度、下一步，或者要新开任务时先查；同一个意图已经有卡就沿用。可以写成文字提议开卡，背景和目标要有对话依据。
+<!-- edges-seed:projects -->
+给任务、笔记选主题前先查；有合适的就归进去，没有就不硬归。识别出该新建或该调整归类的候选，可以提议一次，用户同意了才写。
 <!-- edges-constraints:end -->
 
 <!-- edges-local:start -->
