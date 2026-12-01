@@ -2,64 +2,29 @@
   "version": 1,
   "skills": {
     "edges": {
-      "source": "../../edges/packages/cli/skills",
+      "source": "./edges/packages/skills",
       "sourceType": "local",
-      "computedHash": "e336f8131ccf2f780ee13d288b2341f71e75508db53da40a9c00264952cc88a7"
+      "computedHash": "bcaf409c020df29300ea1f94619566d0427f7e3d0395be770dfeed49636decf1"
     },
     "edges-create-dream-routine": {
-      "source": "../../edges/packages/cli/skills",
+      "source": "./edges/packages/skills",
       "sourceType": "local",
       "computedHash": "c0911eac6bfd1f1d0ef12587f0a144e37cff3224e7beb5371c33bffb860c6cd6"
     },
-    "edges-create-notes": {
-      "source": "./edges/packages/skills",
-      "sourceType": "local",
-      "computedHash": "e5ac7844c205d852356c0fb7d2fc927490cc79e333b1dba124cf4c639f29f7c8"
-    },
-    "edges-create-tasks": {
-      "source": "./edges/packages/skills",
-      "sourceType": "local",
-      "computedHash": "8b53b13f23420b5c34fbb73819134bc4ed1ee803b4d598810aa4c84b54040f2a"
-    },
     "edges-dream": {
-      "source": "../../edges/packages/cli/skills",
+      "source": "./edges/packages/skills",
       "sourceType": "local",
       "computedHash": "9d0ca3742c283c2fb2a2907c9103f442216612d3868823fbe6e377072985c6c0"
     },
-    "edges-langfuse-agent-tracing": {
-      "source": "./edges/packages/skills",
-      "sourceType": "local",
-      "computedHash": "101f2b9fc648a1a32c37dd35be292b2a135790cbfe82f0e7787dbcaf010f0b1d"
-    },
-    "edges-memory-add-type": {
-      "source": "./edges/packages/skills",
-      "sourceType": "local",
-      "computedHash": "7938d6860bb557b7426e4ebbfa01a1eef7d3ea3c078e7ea85d885e0d889886b2"
-    },
-    "edges-memory-ask": {
-      "source": "./edges/packages/skills",
-      "sourceType": "local",
-      "computedHash": "bdae59e50c8a60ec4675024ca60a5c0ebdc2181bdd6bca445211ce1cb47084f1"
-    },
-    "edges-memory-remember": {
-      "source": "./edges/packages/skills",
-      "sourceType": "local",
-      "computedHash": "875490148e45f1ff33f1863a7049f23ba321312e7a42ad6a415c3ef0b34b28d4"
-    },
     "edges-observe": {
-      "source": "../../edges/packages/cli/skills",
+      "source": "./edges/packages/skills",
       "sourceType": "local",
       "computedHash": "7bff5df7a6c0a79d0142db8b8762a5235858dad54c15da2cc5af1b898e937c3c"
     },
     "edges-onboarding": {
-      "source": "../../edges/packages/cli/skills",
-      "sourceType": "local",
-      "computedHash": "cd224c386d169ab5b2cb8c00c498621b8a465d9fd784a7dd438034b6ec027387"
-    },
-    "edges-tasks-classify": {
       "source": "./edges/packages/skills",
       "sourceType": "local",
-      "computedHash": "de5c199ff00b316e70ca8b69352f116ec938661ddfdc9b7ba6048d0e5a3cfdc0"
+      "computedHash": "e7c45c9591ab19cfe0c3aa91e1a5df0c44effbacb4c9b56f1510224d141eb951"
     }
   }
 }
