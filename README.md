@@ -33,7 +33,6 @@ git submodule update --init
 - 公开内容写 `edges-brain-viruspc/`。
 - 私密内容写 `edges-brain-viruspc-private/`。
 - 框架改动写 `edges/`。
-- 还没归档的草稿、截图和预览放 `.work/<任务名>/`。这是本地暂存，长期内容再归入对应子模块。
 
 笔记、任务、记忆、技能和项目怎么组织，读目标目录自己的 `README.md`；该目录有 `AGENTS.md` 时一并阅读。
 
