@@ -26,6 +26,8 @@ git submodule update --init
 
 私密脑需要 [edges-brain-viruspc-private](https://github.com/VirusPC/edges-brain-viruspc-private) 的访问权限。某个目录还是空的时，在仓库根执行 `git submodule update --init -- <目录>`。
 
+应用应直接打开本仓作为 workspace。如果应用固定使用其他 cwd，则应在它支持的启动指令或全局指令中引用 [`AGENTS.md`](AGENTS.md)。安装流程需建立这一入口。仅克隆仓库或安装技能，不保证应用会自动发现、加载 `AGENTS.md`；该文件也不会自行改变应用的 workspace 配置。
+
 ## 写到哪里
 
 - 公开内容写 `edges-brain-viruspc/`。
