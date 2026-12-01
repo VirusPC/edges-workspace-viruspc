@@ -1,22 +1,6 @@
 # edges-workspace-viruspc
 
-peng cheng 的默认工作区：工作区根以三个顶层 git submodule 挂载框架仓、公开脑与私密脑。安装并加载本入口后，以本仓作为工作区根，默认内容写入对应内容子模块，本仓 harness 作工作区级索引。
-
-## 内容子模块
-
-工作区根的这三个目录是普通 git submodule。新克隆本仓后，在工作区根执行 `git submodule update --init` 检出。这三份不写入 `.edges/compose/README.md`。
-
-| 路径 | 角色 | 远程 |
-| --- | --- | --- |
-| `edges/` | Edges 框架仓：CLI、skills、extensions、ADR。改框架能力时写这里。 | https://github.com/VirusPC/edges.git |
-| `edges-brain-viruspc/` | 公开个人大脑：默认写跨项目公开判断、笔记、任务。 | https://github.com/VirusPC/edges-brain-viruspc.git |
-| `edges-brain-viruspc-private/` | 私密个人大脑：只写敏感或私密内容。 | https://github.com/VirusPC/edges-brain-viruspc-private.git |
-
-## 内容归属
-
-新内容（笔记、调研、任务、项目材料等）按归属写进对应内容子模块，不在本仓根目录堆正文。修改现有项目代码时，在该项目目录内完成。
-
-目标子模块未检出时，在工作区根运行 `git submodule update --init -- <路径>`。鉴权或网络受阻时说明待归档目标，不要把缺失子模块的普通目录当作已检出仓库，也不要把私密内容改存公开脑。
+peng cheng 的默认工作区。安装并加载本入口后，以本仓作为工作区根，本仓 harness 作工作区级索引。
 
 <!-- edges:start -->
 <!-- edges-constraints:start -->
