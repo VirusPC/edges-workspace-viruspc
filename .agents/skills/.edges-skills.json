@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "skills": {
+    "edges": {
+      "hash": "ff480da7717a32b06e8b8a65a59d4300af58cda1758124152c09611d740ed02f"
+    },
+    "edges-create-dream-routine": {
+      "hash": "b18850a6646aea5c5d20e781e7d4bb4d9cd93a302d67bf0226029da9dd464f38"
+    },
+    "edges-dream": {
+      "hash": "55443e2c2bd20bf02c483eead61cf6f26c10ad4060492bbb69644c0a8e8c3fa3"
+    },
+    "edges-observe": {
+      "hash": "4577dae26179313aff278e966057049c4542d83924884b053a2f5d144799d575"
+    },
+    "edges-onboarding": {
+      "hash": "33e75a62be5833a1177dc841be8f4a60d5481a57e21ec9b01063f18b291fe8a4"
+    }
+  }
+}
