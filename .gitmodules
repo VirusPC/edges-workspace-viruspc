@@ -1,9 +1,9 @@
+[submodule "edges"]
+	path = edges
+	url = https://github.com/VirusPC/edges.git
 [submodule "edges-brain-viruspc"]
 	path = edges-brain-viruspc
 	url = https://github.com/VirusPC/edges-brain-viruspc.git
 [submodule "edges-brain-viruspc-private"]
 	path = edges-brain-viruspc-private
 	url = https://github.com/VirusPC/edges-brain-viruspc-private.git
-[submodule "edges"]
-	path = edges
-	url = https://github.com/VirusPC/edges.git
